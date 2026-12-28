@@ -25,6 +25,9 @@
     "test:unit": "vitest run --exclude 'test/docker/**'",
     "test:docker": "vitest run test/docker"
   },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
   "devDependencies": {
     "@types/node": "22.20.8",
     "prettier": "3.10.3",
