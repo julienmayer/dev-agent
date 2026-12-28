@@ -23,7 +23,9 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:unit": "vitest run --exclude 'test/docker/**'",
-    "test:docker": "vitest run test/docker"
+    "test:docker": "vitest run test/docker",
+    "devagent": "node --disable-warning=ExperimentalWarning src/cli.ts",
+    "demo": "node --disable-warning=ExperimentalWarning src/cli.ts demo"
   },
   "dependencies": {
     "@modelcontextprotocol/client": "2.6.0",
