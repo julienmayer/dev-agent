@@ -1,0 +1,6 @@
+dist/
+coverage/
+eval/fixtures/
+eval/results/
+*.md
+package-lock.json
