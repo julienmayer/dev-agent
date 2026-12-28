@@ -25,7 +25,8 @@
     "test:unit": "vitest run --exclude 'test/docker/**'",
     "test:docker": "vitest run test/docker",
     "devagent": "node --disable-warning=ExperimentalWarning src/cli.ts",
-    "demo": "node --disable-warning=ExperimentalWarning src/cli.ts demo"
+    "demo": "node --disable-warning=ExperimentalWarning src/cli.ts demo",
+    "eval:verifier": "node --disable-warning=ExperimentalWarning eval/verifier-selftest.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/client": "2.6.0",
