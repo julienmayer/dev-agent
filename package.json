@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Projet pédagogique personnel : un agent de développement en ligne de commande, avec un modèle local",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22.18"
