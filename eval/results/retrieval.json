@@ -1,0 +1,292 @@
+{
+  "corpusFiles": 17,
+  "corpusBytes": 5556,
+  "embeddingModel": "embeddinggemma",
+  "note": "",
+  "rows": [
+    {
+      "method": "ripgrep (termes)",
+      "kind": "identifier",
+      "questions": 6,
+      "recallAt1": 0.6666666666666666,
+      "recallAt5": 1,
+      "meanMs": 5.0181220000001,
+      "storageBytes": 0,
+      "meanResultTokens": 166.33333333333334
+    },
+    {
+      "method": "ripgrep (termes)",
+      "kind": "business",
+      "questions": 6,
+      "recallAt1": 0.16666666666666666,
+      "recallAt5": 0.16666666666666666,
+      "meanMs": 19.965222166666535,
+      "storageBytes": 0,
+      "meanResultTokens": 281.5
+    },
+    {
+      "method": "carte (symboles)",
+      "kind": "identifier",
+      "questions": 6,
+      "recallAt1": 1,
+      "recallAt5": 1,
+      "meanMs": 0.6943681666666635,
+      "storageBytes": 0,
+      "meanResultTokens": 422.1666666666667
+    },
+    {
+      "method": "carte (symboles)",
+      "kind": "business",
+      "questions": 6,
+      "recallAt1": 0.16666666666666666,
+      "recallAt5": 0.16666666666666666,
+      "meanMs": 0.7122945000000224,
+      "storageBytes": 0,
+      "meanResultTokens": 302.3333333333333
+    },
+    {
+      "method": "FTS5 BM25",
+      "kind": "identifier",
+      "questions": 6,
+      "recallAt1": 0.8333333333333334,
+      "recallAt5": 1,
+      "meanMs": 0.7258333333331848,
+      "storageBytes": 5556,
+      "meanResultTokens": 166.33333333333334
+    },
+    {
+      "method": "FTS5 BM25",
+      "kind": "business",
+      "questions": 6,
+      "recallAt1": 0.16666666666666666,
+      "recallAt5": 0.3333333333333333,
+      "meanMs": 0.8062646666668721,
+      "storageBytes": 5556,
+      "meanResultTokens": 625.6666666666666
+    },
+    {
+      "method": "embeddings (embeddinggemma)",
+      "kind": "identifier",
+      "questions": 6,
+      "recallAt1": 1,
+      "recallAt5": 1,
+      "meanMs": 65.08322883333328,
+      "storageBytes": 52224,
+      "meanResultTokens": 650.5
+    },
+    {
+      "method": "embeddings (embeddinggemma)",
+      "kind": "business",
+      "questions": 6,
+      "recallAt1": 0.8333333333333334,
+      "recallAt5": 1,
+      "meanMs": 62.05170900000007,
+      "storageBytes": 52224,
+      "meanResultTokens": 642.5
+    },
+    {
+      "method": "fusion BM25 + embeddings",
+      "kind": "identifier",
+      "questions": 6,
+      "recallAt1": 0.8333333333333334,
+      "recallAt5": 1,
+      "meanMs": 13.855737000000014,
+      "storageBytes": 57780,
+      "meanResultTokens": 650.5
+    },
+    {
+      "method": "fusion BM25 + embeddings",
+      "kind": "business",
+      "questions": 6,
+      "recallAt1": 0.16666666666666666,
+      "recallAt5": 0.5,
+      "meanMs": 18.58089466666661,
+      "storageBytes": 57780,
+      "meanResultTokens": 620
+    }
+  ],
+  "rankOfExpectedFile": {
+    "i1": {
+      "ripgrep (termes)": 1,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 1,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 1
+    },
+    "i2": {
+      "ripgrep (termes)": 1,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 1,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 1
+    },
+    "i3": {
+      "ripgrep (termes)": 1,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 1,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 1
+    },
+    "i4": {
+      "ripgrep (termes)": 2,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 1,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 1
+    },
+    "i5": {
+      "ripgrep (termes)": 2,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 3,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 2
+    },
+    "i6": {
+      "ripgrep (termes)": 1,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 1,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 1
+    },
+    "b1": {
+      "ripgrep (termes)": 10,
+      "carte (symboles)": null,
+      "FTS5 BM25": null,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 10
+    },
+    "b2": {
+      "ripgrep (termes)": null,
+      "carte (symboles)": null,
+      "FTS5 BM25": null,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 6
+    },
+    "b3": {
+      "ripgrep (termes)": null,
+      "carte (symboles)": null,
+      "FTS5 BM25": null,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 6
+    },
+    "b4": {
+      "ripgrep (termes)": null,
+      "carte (symboles)": null,
+      "FTS5 BM25": 3,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 2
+    },
+    "b5": {
+      "ripgrep (termes)": null,
+      "carte (symboles)": null,
+      "FTS5 BM25": 8,
+      "embeddings (embeddinggemma)": 2,
+      "fusion BM25 + embeddings": 4
+    },
+    "b6": {
+      "ripgrep (termes)": 1,
+      "carte (symboles)": 1,
+      "FTS5 BM25": 1,
+      "embeddings (embeddinggemma)": 1,
+      "fusion BM25 + embeddings": 1
+    }
+  },
+  "questions": [
+    {
+      "id": "i1",
+      "kind": "identifier",
+      "text": "MAX_PERCENT",
+      "files": [
+        "src/validation/percent.js"
+      ]
+    },
+    {
+      "id": "i2",
+      "kind": "identifier",
+      "text": "FREE_FROM_CENTS",
+      "files": [
+        "src/pricing/shipping.js"
+      ]
+    },
+    {
+      "id": "i3",
+      "kind": "identifier",
+      "text": "SIMPLE_EMAIL",
+      "files": [
+        "src/validation/email.js"
+      ]
+    },
+    {
+      "id": "i4",
+      "kind": "identifier",
+      "text": "availableUnits",
+      "files": [
+        "src/inventory/stock.js"
+      ]
+    },
+    {
+      "id": "i5",
+      "kind": "identifier",
+      "text": "orderTotal",
+      "files": [
+        "src/orders/order.js"
+      ]
+    },
+    {
+      "id": "i6",
+      "kind": "identifier",
+      "text": "pageCount",
+      "files": [
+        "src/orders/pagination.js"
+      ]
+    },
+    {
+      "id": "b1",
+      "kind": "business",
+      "text": "À partir de quel montant les frais de port sont-ils gratuits ?",
+      "files": [
+        "src/pricing/shipping.js"
+      ]
+    },
+    {
+      "id": "b2",
+      "kind": "business",
+      "text": "Que se passe-t-il quand un client commande plus d'articles que disponibles ?",
+      "files": [
+        "src/inventory/stock.js"
+      ]
+    },
+    {
+      "id": "b3",
+      "kind": "business",
+      "text": "Où calcule-t-on le prix final d'un panier avec promotion ?",
+      "files": [
+        "src/orders/order.js"
+      ]
+    },
+    {
+      "id": "b4",
+      "kind": "business",
+      "text": "Comment un nom de produit devient-il une adresse web ?",
+      "files": [
+        "src/text/slug.js"
+      ]
+    },
+    {
+      "id": "b5",
+      "kind": "business",
+      "text": "Quelle est la règle d'arrondi d'une réduction ?",
+      "files": [
+        "src/pricing/discount.js"
+      ]
+    },
+    {
+      "id": "b6",
+      "kind": "business",
+      "text": "Comment découpe-t-on un long catalogue en plusieurs écrans ?",
+      "files": [
+        "src/orders/pagination.js"
+      ]
+    }
+  ]
+}
