@@ -1,0 +1,62 @@
+[
+  {
+    "contextTokens": 4100,
+    "summarize": true,
+    "tokens": 3255,
+    "droppedGroups": 9,
+    "apiConstraint": true,
+    "editKnown": true,
+    "failureKnown": true,
+    "exploredKnown": "10/10"
+  },
+  {
+    "contextTokens": 4100,
+    "summarize": false,
+    "tokens": 3344,
+    "droppedGroups": 6,
+    "apiConstraint": true,
+    "editKnown": false,
+    "failureKnown": false,
+    "exploredKnown": "8/10"
+  },
+  {
+    "contextTokens": 4500,
+    "summarize": true,
+    "tokens": 3739,
+    "droppedGroups": 6,
+    "apiConstraint": true,
+    "editKnown": true,
+    "failureKnown": true,
+    "exploredKnown": "10/10"
+  },
+  {
+    "contextTokens": 4500,
+    "summarize": false,
+    "tokens": 3578,
+    "droppedGroups": 5,
+    "apiConstraint": true,
+    "editKnown": false,
+    "failureKnown": false,
+    "exploredKnown": "9/10"
+  },
+  {
+    "contextTokens": 5500,
+    "summarize": true,
+    "tokens": 4593,
+    "droppedGroups": 0,
+    "apiConstraint": true,
+    "editKnown": true,
+    "failureKnown": true,
+    "exploredKnown": "10/10"
+  },
+  {
+    "contextTokens": 5500,
+    "summarize": false,
+    "tokens": 4593,
+    "droppedGroups": 0,
+    "apiConstraint": true,
+    "editKnown": true,
+    "failureKnown": true,
+    "exploredKnown": "10/10"
+  }
+]
