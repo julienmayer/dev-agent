@@ -14,7 +14,28 @@ Ce rapport sépare ce qui a été mesuré, ce que cela permet de dire et ce qui 
 
 ## Corriger des défauts
 
-Le benchmark de 36 essais n'a pas encore de résultat complet. Aucun taux de réussite n'est donc annoncé.
+Modèle `qwen3:4b`, sur quatre cœurs sans carte graphique. Chaque tâche est tentée trois fois par variante, avec au plus 5 minutes, 14 tours et 20 appels d'outils par essai.
+
+| | Sans carte | Avec carte |
+| --- | --- | --- |
+| Corrections vérifiées | 4/18 | 8/18 |
+| Intervalle de confiance à 95 % | 9 à 45 % | 25 à 66 % |
+| `percent-zero` | 0/3 | 3/3 |
+| `discount-rounding` | 3/3 | 2/3 |
+| `stock-mutation` | 1/3 | 1/3 |
+| `pagination-last-page` | 0/3 | 1/3 |
+| `slug-max-length` (fonctionnalité) | 0/3 | 1/3 |
+| `format-price` (fonctionnalité) | 0/3 | 0/3 |
+
+**Ce que cela montre.** Ce petit modèle corrige 12 essais sur 36, dont une seule fonctionnalité sur 12. Le moteur n'a jamais annoncé une réussite que le vérificateur contredit. Dans les 36 essais, le dépôt original est resté intact et aucun effet n'a été exécuté deux fois.
+
+**Ce que cela ne montre pas.** L'écart entre variantes n'est pas concluant : les intervalles se recouvrent (test exact de Fisher, p = 0,29), et trois des quatre réussites d'écart viennent d'une seule tâche. Sans la carte, deux essais au moins de `percent-zero` se sont arrêtés après six chemins de fichier invalides de suite.
+
+**Le temps pèse lourd.** 22 essais ont atteint les 5 minutes, et 3 autres la limite de tours. Dans 6 cas, la correction était juste mais l'essai s'est arrêté avant que l'agent conclue. Une machine plus rapide donnerait d'autres chiffres.
+
+**Conditions.** La série a été interrompue une fois et reprise : l'essai en cours a été refait. D'autres travaux légers ont tourné sur la machine pendant les premiers essais, ce qui a pu les ralentir. Des séries partielles antérieures ont été écartées parce que le code avait changé entre-temps. Leurs résultats ne sont pas repris ici.
+
+Le [rapport complet](../eval/results/bench/report.md) détaille chaque échec. Les lignes brutes et les traces expurgées sont dans le même dossier.
 
 ## Localiser le bon fichier
 
