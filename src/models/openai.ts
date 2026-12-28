@@ -50,6 +50,7 @@ export class OpenAIModel implements ModelAdapter {
       baseURL: options.baseURL ?? DEFAULT_BASE_URL,
       maxRetries: 0, // le moteur est seul responsable des relances
       logLevel: "off",
+      fetchOptions: { redirect: "error" }, // l'accord ne vaut que pour la destination annoncée
     });
   }
 

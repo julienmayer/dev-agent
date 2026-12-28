@@ -43,6 +43,15 @@ async function failureOf(promise: Promise<unknown>): Promise<ModelError> {
 }
 
 describe("OpenAI Responses", () => {
+  test("ne suit aucune redirection : le code n'atteint que la destination accordée", async () => {
+    const elsewhere = await serve((_, response) => sendEvents(response, responsesEvents({ text: "fin" })));
+    const { url } = await serve(
+      (_, response) => void response.writeHead(307, { location: `${elsewhere.url}/responses` }).end(),
+    );
+    expect((await failureOf(openai(url).generate(request()))).code).toBe("connection");
+    expect(elsewhere.exchanges).toHaveLength(0);
+  });
+
   test("assemble des appels entrelacés dans l'ordre et garde call_id", async () => {
     const events = responsesEvents(twoReads);
     const { url, exchanges } = await serve((_, response) => sendEvents(response, events));
