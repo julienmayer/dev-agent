@@ -1,0 +1,31 @@
+{
+  "name": "devagent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Projet pédagogique personnel : un agent de développement en ligne de commande, avec un modèle local",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "devagent": "dist/src/cli.js"
+  },
+  "files": [
+    "dist",
+    "eval/fixtures",
+    "README.md",
+    "docs"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run --exclude 'test/docker/**'",
+    "test:docker": "vitest run test/docker"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
