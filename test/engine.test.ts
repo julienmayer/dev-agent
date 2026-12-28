@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { chmodSync, existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, test } from "vitest";
 import { AgentError } from "../src/errors.ts";
@@ -377,10 +377,12 @@ describe("application à l'original", () => {
   test("écrit le diff accepté et rien d'autre", async () => {
     const h = fixing([read, edit(), conclude], { approver: answering("granted").approver });
     writeFiles(h.root, { "local.txt": "travail en cours" });
+    chmodSync(join(h.root, "src/a.js"), 0o600);
     const { id } = await h.run();
     expect(await applyToOriginal(h.deps, id, signal)).toMatchObject({ status: "ok" });
     expect(readFileSync(join(h.root, "src/a.js"), "utf8")).toBe(FIXED);
     expect(readFileSync(join(h.root, "local.txt"), "utf8")).toBe("travail en cours");
+    expect(statSync(join(h.root, "src/a.js")).mode & 0o777).toBe(0o600);
   });
 
   test("avertit quand la session critères de fin ne sont pas vérifiés", async () => {

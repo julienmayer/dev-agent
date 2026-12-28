@@ -175,12 +175,12 @@ function observe(root: string, { path, beforeHash, afterHash }: FileWrite): "bef
 
 /**
  * Écrit à côté puis bascule : une coupure laisse l'ancien ou le nouveau fichier, jamais un mélange.
+ * Un fichier modifié garde ses droits d'accès.
  */
 function writeAtomic(root: string, path: string, content: Uint8Array, mustCreate: boolean): void {
   mkdirSync(dirname(join(root, ...path.split("/"))), { recursive: true });
   const destination = destinationOf(root, path);
-  const executable = !mustCreate && (lstatSync(destination).mode & 0o100) !== 0;
-  const mode = executable ? 0o755 : 0o644;
+  const mode = mustCreate ? 0o644 : lstatSync(destination).mode & 0o777;
   const temporary = join(dirname(destination), `.devagent-${randomBytes(6).toString("hex")}.tmp`);
   const fd = openSync(
     temporary,
