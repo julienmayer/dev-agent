@@ -1,0 +1,35 @@
+{
+  "model": "ollama:qwen3:4b",
+  "modelDigest": "c6eb03af4a4cf76491fee368c2cb904989f81844de466ac27f902d872fb825ba",
+  "temperature": 0.6,
+  "seed": 20261228,
+  "repetitions": 3,
+  "tasks": [
+    "percent-zero",
+    "discount-rounding",
+    "stock-mutation",
+    "pagination-last-page",
+    "slug-max-length",
+    "format-price"
+  ],
+  "limits": {
+    "maxTurns": 14,
+    "maxToolCalls": 20,
+    "maxAttempts": 3,
+    "maxDurationMs": 300000,
+    "contextTokens": 8192,
+    "outputTokens": 1200,
+    "maxCostUsd": 1,
+    "reservedToolCalls": 3
+  },
+  "image": "node:22.24.0-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e",
+  "agentHash": "a3cc43f01cf4758ebbe9c455af41896f086e7b46f61739180f768ea470ae14c1",
+  "fixtureHash": "06838c9a84ea530cdb16654d0cf078bf33f78fe8fb92a1fa44f6351b8ffbbeca",
+  "verifierHash": "a45bfbf40a7286408c4cc2e7e661a7fd59b89b9aee7adf6033f7a4937daab984",
+  "node": "v22.24.0",
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 4,
+    "memoryGb": 16
+  }
+}
