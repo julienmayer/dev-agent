@@ -27,7 +27,8 @@
     "devagent": "node --disable-warning=ExperimentalWarning src/cli.ts",
     "demo": "node --disable-warning=ExperimentalWarning src/cli.ts demo",
     "eval:verifier": "node --disable-warning=ExperimentalWarning eval/verifier-selftest.ts",
-    "eval:retrieval": "node --disable-warning=ExperimentalWarning eval/retrieval.ts"
+    "eval:retrieval": "node --disable-warning=ExperimentalWarning eval/retrieval.ts",
+    "eval:compaction": "node --disable-warning=ExperimentalWarning eval/compaction.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/client": "2.6.0",
