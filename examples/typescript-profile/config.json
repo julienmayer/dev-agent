@@ -1,0 +1,12 @@
+{
+  "limits": { "maxTurns": 20 },
+  "profiles": {
+    "types": {
+      "kind": "types",
+      "image": "sha256:REMPLACER_PAR_L_IDENTIFIANT_LOCAL_DE_L_IMAGE",
+      "argv": ["tsc", "--noEmit", "--pretty", "false"],
+      "parser": "exit-code",
+      "timeoutMs": 60000
+    }
+  }
+}
